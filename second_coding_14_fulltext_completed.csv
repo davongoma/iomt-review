@@ -1,0 +1,15 @@
+﻿Ref_ID,Year,DOI,Coder,Source_read,Scope,Maturity,IoMT,Confidence,Notes
+9,2024,10.1109/ACCESS.2024.3374629,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Hardware / Emulated,No,High,BlueField-2 DPUs in two Dell servers (Sec. II Experimental Setup).
+14,2024,10.1109/ACCESS.2024.3432610,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Simulated,No,High,"Flower simulation on an Intel i9 PC, MNIST and CIFAR-10 (Sec. V-A)."
+15,2024,10.1109/ACCESS.2024.3435451,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Hardware / Emulated,No,High,Measured on an ODROID-XU4 ARMv7 board.
+1,2023,10.1109/ACCESS.2023.3304541,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Simulated,No,High,Simulations on MNIST and CIFAR-10.
+2,2023,10.1109/ACCESS.2023.3267431,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Simulated,Yes,High,PySyft on an Intel i7 PC; blockchain nodes in Docker containers on general-purpose servers. Drug recommendation data for IoMT.
+3,2023,10.1109/ACCESS.2023.3326155,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Simulated,Yes,High,Simulations on an Intel Xeon server (Hardware Specifications).
+4,2023,10.1109/ACCESS.2023.3240304,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Theoretical only (not in codebook),No,High,Security proof plus theoretical communication and computation cost tables; no runtimes or implementation found.
+5,2024,10.1109/ACCESS.2024.3359272,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Simulated,No,High,"Blockchain simulation, Fashion-MNIST and notMNIST."
+6,2024,10.1109/ACCESS.2024.3493112,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Simulated,No,Medium (IoMT),"Python/PyTorch on Intel i7/i5 CPUs and NVIDIA GPUs; MNIST, Fashion-MNIST, CIFAR-10, Heart Disease. IoMT BORDERLINE: general IoT paper with one clinical dataset; adjudicate."
+7,2024,10.1109/ACCESS.2024.3377561,David,"Full-text PDF (abstract, system model, setup passages)",Secondary,Secondary review,Yes,High,"Self-described survey, DL security and privacy in IoMT."
+8,2024,10.1109/ACCESS.2024.3381528,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Simulated,Yes,High,"Python on an Intel i7 PC, WUSTL-EHMS-2020 dataset (Sec. IV)."
+55,2026,10.1109/ACCESS.2025.3648434,David,"Full-text PDF (abstract, system model, setup passages)",Primary,Simulated,Yes,High,Python/TensorFlow and Hyperledger Fabric on one GPU server; includes a medical imaging dataset.
+10,2024,10.1109/OJCOMS.2024.3486649,David,"Full-text PDF (abstract, system model, setup passages)",Secondary,Secondary review,No,High,Review of PQC for UAVs.
+11,2024,10.1109/ACCESS.2024.3429205,David,"Full-text PDF (abstract, system model, setup passages)",Secondary,Secondary review,No,High,"Systematic review, cryptocurrency fraud detection."

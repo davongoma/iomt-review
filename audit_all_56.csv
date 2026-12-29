@@ -1,0 +1,57 @@
+﻿Ref_ID,Year,DOI,Scope,Maturity,IoMT,Latency_or_Energy,Notes,Coder,Confidence
+[1],2023,10.1109/ACCESS.2023.3304541,Primary,Simulated,No,None reported,Simulations on MNIST and CIFAR-10. Latency/energy: none found by text search; values shown only in figures could be missed.,David,High
+[2],2023,10.1109/ACCESS.2023.3267431,Primary,Simulated,Yes,Latency,PySyft on an Intel i7 PC; blockchain nodes in Docker containers on general-purpose servers. Drug recommendation data for IoMT.,David,High
+[3],2023,10.1109/ACCESS.2023.3326155,Primary,Simulated,Yes,Latency,Simulations on an Intel Xeon server (Hardware Specifications).,David,High
+[4],2023,10.1109/ACCESS.2023.3240304,Primary,Theoretical only (not in codebook),No,Theoretical cost only,Security proof plus theoretical communication and computation cost tables; no runtimes or implementation found.,David,High
+[5],2024,10.1109/ACCESS.2024.3359272,Primary,Simulated,No,Latency,"Blockchain simulation, Fashion-MNIST and notMNIST.",David,High
+[6],2024,10.1109/ACCESS.2024.3493112,Primary,Simulated,No,None reported,"Python/PyTorch on Intel i7/i5 CPUs and NVIDIA GPUs; MNIST, Fashion-MNIST, CIFAR-10, Heart Disease. IoMT BORDERLINE: general IoT paper with one clinical dataset; adjudicate. Latency/energy: none found by text search; values shown only in figures could be missed.",David,Medium (IoMT)
+[7],2024,10.1109/ACCESS.2024.3377561,Secondary,Secondary review,Yes,N/A (review),"Self-described survey, DL security and privacy in IoMT.",David,High
+[8],2024,10.1109/ACCESS.2024.3381528,Primary,Simulated,Yes,Latency,"Python on an Intel i7 PC, WUSTL-EHMS-2020 dataset (Sec. IV).",David,High
+[9],2024,10.1109/ACCESS.2024.3374629,Primary,Hardware / Emulated,No,Latency,BlueField-2 DPUs in two Dell servers (Sec. II Experimental Setup).,David,High
+[10],2024,10.1109/OJCOMS.2024.3486649,Secondary,Secondary review,No,N/A (review),Review of PQC for UAVs.,David,High
+[11],2024,10.1109/ACCESS.2024.3429205,Secondary,Secondary review,No,N/A (review),"Systematic review, cryptocurrency fraud detection.",David,High
+[12],2024,10.1109/ACCESS.2024.3447829,Primary,Simulated,Yes,Latency,Python implementation; computation and encryption time; medical data.,David,High
+[13],2024,10.1109/ACCESS.2024.3428490,Secondary,Secondary review,No,N/A (review),Review of blockchain security for IoT.,David,High
+[14],2024,10.1109/ACCESS.2024.3432610,Primary,Simulated,No,Latency,"Flower simulation on an Intel i9 PC, MNIST and CIFAR-10 (Sec. V-A).",David,High
+[15],2024,10.1109/ACCESS.2024.3435451,Primary,Hardware / Emulated,No,Latency,Measured on an ODROID-XU4 ARMv7 board.,David,High
+[16],2025,10.1109/ACCESS.2025.3593953,Secondary,Secondary review,No,N/A (review),Review of cryptography in FL; healthcare is one domain of several.,David,Medium
+[17],2025,10.1109/ACCESS.2025.3608623,Secondary,Secondary review,No,N/A (review),Survey of pre/post-quantum security for 5G IoT; smart health is one application.,David,Medium
+[18],2025,10.1109/ACCESS.2025.3641035,Primary,Hardware / Emulated,Yes,Latency,Low-power client is a physical ARM + NVIDIA Maxwell device (Table 4); training and MQTT timing; stroke data.,David,High
+[19],2025,10.1109/ACCESS.2025.3576506,Primary,Simulated,No,None reported,Simulated environment with controlled datasets. Latency/energy: none found by text search; values shown only in figures could be missed.,David,High
+[20],2025,10.1109/ACCESS.2025.3604287,Secondary,Secondary review,No,N/A (review),Review of ML with blockchain; general.,David,Medium
+[21],2025,10.1109/ACCESS.2025.3587345,Secondary,Secondary review,Yes,N/A (review),Systematic review of blockchain FL in healthcare.,David,High
+[22],2025,10.1109/ACCESS.2025.3583667,Primary,Simulated,Yes,Latency,"Response times reported; platform not clearly stated. IoMT BORDERLINE: pharmaceutical cybersecurity, network intrusion datasets.",David,Medium
+[23],2025,10.1109/OJCOMS.2025.3608784,Primary,Simulated,No,Latency,Lab network data; inference timing. IoMT BORDERLINE: smart healthcare is one use case.,David,Medium
+[24],2025,10.1109/OJCOMS.2025.3620094,Primary,Hardware / Emulated,No,Latency,Raspberry Pi 4 device-side testbed; computation cost figures.,David,High
+[25],2025,10.1109/ACCESS.2025.3586416,Primary,Simulated,No,None reported,Backdoor attack on image classification. Latency/energy: none found by text search; values shown only in figures could be missed.,David,High
+[26],2025,10.1109/ACCESS.2025.3638925,Primary,Hardware / Emulated,No,Both,FPGA implementation; execution time and power.,David,High
+[27],2025,10.1109/ACCESS.2025.3560023,Primary,Simulated,No,None reported,Kyber over a simulated AWGN channel. Latency/energy: none found by text search; values shown only in figures could be missed.,David,High
+[28],2025,10.1109/ACCESS.2025.3635532,Primary,Simulated,Yes,None reported,"Six simulated clients, synthetic healthcare data. Latency/energy: none found by text search; values shown only in figures could be missed.",David,High
+[29],2025,10.1109/ACCESS.2025.3541649,Secondary,Secondary review,No,N/A (review),Study and taxonomy of biometric privacy techniques.,David,Medium
+[30],2025,10.1109/JIOT.2025.3605040,Secondary,Secondary review,Yes,N/A (review),Review of quantum computing and healthcare IoT security.,David,High
+[31],2025,10.1109/ACCESS.2025.3565200,Primary,Software-tested,No,Latency,Python primitive timings on a PC; no network or FL simulation.,David,High
+[32],2025,10.1109/ACCESS.2025.3571307,Secondary,Secondary review,No,N/A (review),Survey of lattice-based PQC implementations.,David,High
+[33],2026,10.1109/ACCESS.2026.3660305,Primary,Simulated,Yes,None reported,"Five simulated institutions, brain tumor MRI. Latency/energy: none found by text search; values shown only in figures could be missed.",David,High
+[34],2026,10.1109/ACCESS.2026.3749073,Primary,Hardware / Emulated,No,Both,ESP32 with power monitor; ndnSIM for network tests.,David,High
+[35],2026,10.1109/OJCOMS.2026.3654010,Primary,Hardware / Emulated,No,Both,Raspberry Pi 4 testbed (Table 2); latency and energy tables.,David,High
+[36],2026,10.1109/ACCESS.2026.3704825,Secondary,Secondary review,No,N/A (review),Survey of AI against telecom fraud.,David,High
+[37],2026,10.1109/ACCESS.2026.3709843,Primary,Simulated,Yes,None reported,Offline ML experiments on medical imaging. Latency/energy: none found by text search; values shown only in figures could be missed.,David,High
+[38],2026,10.1109/JIOT.2026.3663839,Primary,Hardware / Emulated,No,Both,Cortex-M4 (EFR32MG12) nodes; energy and cycle time.,David,High
+[39],2026,10.1109/ACCESS.2026.3713756,Primary,Simulated,No,Latency,Workstation FL experiments; per-round overhead.,David,High
+[40],2026,10.1109/ACCESS.2026.3728130,Primary,Simulated,Yes,Latency,Workstation FL on healthcare-IoT datasets.,David,High
+[41],2026,10.1109/JIOT.2026.3743137,Primary,Simulated,Yes,Latency,NS-3 simulation of IoMT flows; physical validation left to future work.,David,High
+[42],2026,10.1109/ACCESS.2026.3666758,Primary,Simulated,No,Latency,PyTorch on A100 GPUs; runtime per round.,David,High
+[43],2026,10.1109/OJCOMS.2026.3722670,Primary,Simulated,Yes,Both,"Simulations; Cortex-M7 latency and energy are estimates, not measurements.",David,Medium
+[44],2026,10.1109/ACCESS.2026.3670129,Primary,Hardware / Emulated,No,Both,RISC-V SoC on FPGA; cycles and power.,David,High
+[45],2026,10.1109/ACCESS.2026.3719290,Primary,Simulated,Yes,None reported,"IoMT BORDERLINE: CIFAR-10 and HAM10000, framed around medical data. Latency/energy: none found by text search; values shown only in figures could be missed.",David,Medium
+[46],2026,10.1109/ACCESS.2026.3682760,Primary,Software-tested,No,Latency,Kyber/Dilithium microbenchmarks and loopback TLS on one laptop.,David,High
+[47],2026,10.1109/ACCESS.2026.3754022,Primary,Simulated,Yes,None reported,Backdoor attack on federated brain tumor MRI classification. Latency/energy: none found by text search; values shown only in figures could be missed.,David,High
+[48],2026,10.1109/ACCESS.2026.3728087,Primary,Hardware / Emulated,No,Latency,STM32 Cortex-M4 cycle counts; energy stated as unmeasured.,David,High
+[49],2026,10.1109/ACCESS.2026.3737013,Primary,Hardware / Emulated,No,Latency,Raspberry Pi 5 edge node; virtual IoT nodes.,David,High
+[50],2026,10.1109/jiot.2026.3654063,Primary,Simulated,Yes,None reported,"CIFAR-10; framework aimed at hospital IoT. PDF IS AN arXiv PREPRINT, check published version. Latency/energy: none found by text search; values shown only in figures could be missed.",David,Medium
+[51],2026,10.1109/ACCESS.2026.3693806,Primary,Simulated,Yes,Latency,NumPy on a laptop. IoMT BORDERLINE: two ECG datasets and one industrial.,David,Medium
+[52],2026,10.1109/OJCOMS.2026.3667693,Primary,Simulated,Yes,Latency,Dataset-driven simulation of healthcare IoT clients; no physical devices.,David,High
+[53],2026,10.1109/ACCESS.2026.3700048,Primary,Simulated,Yes,Latency,PyTorch prototype. IoMT BORDERLINE: targets IoT/IoMT but no medical dataset.,David,Medium
+[54],2026,10.1109/OJCOMS.2026.3658464,Primary,Simulated,No,Latency,"Python, MATLAB and NS-3 on a GPU system; UAV.",David,High
+[55],2026,10.1109/ACCESS.2025.3648434,Primary,Simulated,Yes,Latency,Python/TensorFlow and Hyperledger Fabric on one GPU server; includes a medical imaging dataset.,David,High
+[56],2026,10.1109/JIOT.2026.3680265,Primary,Simulated,Yes,Latency,Flower/PyTorch on a PC; genomic healthcare data.,David,High

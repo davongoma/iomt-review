@@ -1,0 +1,33 @@
+﻿Ref_ID,Field,First_rater,human_code,evidence
+1,IoMT,Yes,No,Simulations on MNIST and CIFAR-10.
+4,IoMT,Yes,No,Security proof plus theoretical communication and computation cost tables; no runtimes or implementation found.
+4,Maturity,Simulated,Theoretical only (not in codebook),Security proof plus theoretical communication and computation cost tables; no runtimes or implementation found.
+5,IoMT,Yes,No,"Blockchain simulation, Fashion-MNIST and notMNIST."
+6,IoMT,Yes,No,"Python/PyTorch on Intel i7/i5 CPUs and NVIDIA GPUs; MNIST, Fashion-MNIST, CIFAR-10, Heart Disease. IoMT BORDERLINE: general IoT paper with one clinical dataset; adjudicate."
+7,Maturity,Simulated,Secondary review,"Self-described survey, DL security and privacy in IoMT."
+7,Scope,Primary,Secondary,"Self-described survey, DL security and privacy in IoMT."
+14,IoMT,Yes,No,"Flower simulation on an Intel i9 PC, MNIST and CIFAR-10 (Sec. V-A)."
+14,Maturity,Hardware / Emulated,Simulated,"Flower simulation on an Intel i9 PC, MNIST and CIFAR-10 (Sec. V-A)."
+16,IoMT,Yes,No,Review of cryptography in FL; healthcare is one domain of several.
+17,IoMT,Yes,No,Survey of pre/post-quantum security for 5G IoT; smart health is one application.
+18,Maturity,Simulated,Hardware / Emulated,Low-power client is a physical ARM + NVIDIA Maxwell device (Table 4); training and MQTT timing; stroke data.
+19,IoMT,Yes,No,Simulated environment with controlled datasets.
+20,IoMT,Yes,No,Review of ML with blockchain; general.
+23,IoMT,Yes,No,Lab network data; inference timing. IoMT BORDERLINE: smart healthcare is one use case.
+24,IoMT,Yes,No,Raspberry Pi 4 device-side testbed; computation cost figures.
+24,Maturity,Simulated,Hardware / Emulated,Raspberry Pi 4 device-side testbed; computation cost figures.
+25,IoMT,Yes,No,Backdoor attack on image classification.
+29,IoMT,Yes,No,Study and taxonomy of biometric privacy techniques.
+29,Maturity,Simulated,Secondary review,Study and taxonomy of biometric privacy techniques.
+29,Scope,Primary,Secondary,Study and taxonomy of biometric privacy techniques.
+30,Maturity,Simulated,Secondary review,Review of quantum computing and healthcare IoT security.
+30,Scope,Primary,Secondary,Review of quantum computing and healthcare IoT security.
+31,IoMT,Yes,No,Python primitive timings on a PC; no network or FL simulation.
+31,Maturity,Simulated,Software-tested,Python primitive timings on a PC; no network or FL simulation.
+38,IoMT,Yes,No,Cortex-M4 (EFR32MG12) nodes; energy and cycle time.
+39,IoMT,Yes,No,Workstation FL experiments; per-round overhead.
+41,Maturity,Hardware / Emulated,Simulated,NS-3 simulation of IoMT flows; physical validation left to future work.
+42,IoMT,Yes,No,PyTorch on A100 GPUs; runtime per round.
+46,Maturity,Simulated,Software-tested,Kyber/Dilithium microbenchmarks and loopback TLS on one laptop.
+49,IoMT,Yes,No,Raspberry Pi 5 edge node; virtual IoT nodes.
+55,Maturity,Software-tested,Simulated,Python/TensorFlow and Hyperledger Fabric on one GPU server; includes a medical imaging dataset.

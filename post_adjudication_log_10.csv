@@ -1,0 +1,11 @@
+Ref_ID,Field,Pre_Audit_R1,Post_Adjudication,Evidence
+7,Scope,Primary,Secondary,"Self-described survey, DL security and privacy in IoMT."
+7,Maturity,Simulated,Secondary review,Matches Scope=Secondary.
+14,Maturity,Hardware / Emulated,Simulated,"Flower simulation on Intel i9 PC, MNIST/CIFAR-10."
+4,Maturity,Simulated,Theoretical only,Security proof + theoretical cost tables; no runtime.
+55,Maturity,Software-tested,Simulated,Python/TF + Hyperledger Fabric on GPU server.
+14,IoMT,Yes,No,MNIST and CIFAR-10 only.
+1,IoMT,Yes,No,MNIST and CIFAR-10 only.
+4,IoMT,Yes,No,Theoretical only; no clinical evaluation.
+5,IoMT,Yes,No,Fashion-MNIST and notMNIST only.
+6,IoMT,Yes,No (Borderline),General IoT paper with 1 Heart Disease subset.
